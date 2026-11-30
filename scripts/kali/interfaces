@@ -1,0 +1,13 @@
+# /etc/network/interfaces - Kali Linux, VLAN 99 (Management)
+# Copy to /etc/network/interfaces then: sudo systemctl restart networking
+
+auto lo
+iface lo inet loopback
+
+auto eth0
+iface eth0 inet static
+    address 192.168.99.10
+    netmask 255.255.255.0
+    gateway 192.168.99.1
+    dns-nameservers 192.168.50.10 192.168.50.11
+    dns-search stage.com

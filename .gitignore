@@ -1,0 +1,24 @@
+# Secrets / credentials
+*.key
+*.pem
+*.p12
+*.ovpn
+*.env
+secrets*
+
+# Scan & capture outputs
+scripts/kali/results/
+scripts/kali/captures/
+*.pcap
+*.pcapng
+
+# VM images
+*.vdi
+*.vmdk
+*.ova
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
